@@ -4,7 +4,7 @@
 https://github.com/user-attachments/assets/32a39eea-d9e9-469c-b43c-bdc74031bde6 
 
 ### このWikiの目次
-* [トップページ](https://github.com/koromoko10/0840-Chat/wiki/) - このWikiのトップページです
+> * [トップページ](https://github.com/koromoko10/0840-Chat/wiki/) - このWikiのトップページです
 
 ***
 
