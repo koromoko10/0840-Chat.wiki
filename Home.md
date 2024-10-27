@@ -1,1 +1,14 @@
-Welcome to the 0840-Chat wiki!
+# 0840 Chat 公式Wikiへようこそ！
+### このWikiの目次
+* [トップページ](https://github.com/koromoko10/0840-Chat/wiki/) - このWikiのトップページです
+
+***
+
+### お問い合わせ
+0840 Chat に関するお問い合わせなどありましたら、このリポジトリの _**[Issues](https://github.com/koromoko10/0840-Chat/issues)**_ やこちらの _**[フォーム](https://koromoko10-homepage.jimdofree.com/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/)**_ にてご連絡ください。
+### 作成者について
+0840 Chat は主に **[koromoko10](https://lit.link/koromoko10)** が開発・運営しています。
+#### このプロジェクトの貢献者
+0840 Chat はkoromoko10だけではなく、様々な人が貢献してくださっています。
+ありがとうございます。
+* [TNTSuperMan](https://github.com/TNTSuperMan) 様
