@@ -1,4 +1,8 @@
 # 0840 Chat 公式Wikiへようこそ！
+<img src="https://github.com/koromoko10/0840-Chat/blob/main/assets/logo/0840%20Chat%20logo-high%5Byoko%5D.png?raw=true" title="logo" width="300"><br>
+
+https://github.com/user-attachments/assets/32a39eea-d9e9-469c-b43c-bdc74031bde6 
+
 ### このWikiの目次
 * [トップページ](https://github.com/koromoko10/0840-Chat/wiki/) - このWikiのトップページです
 
