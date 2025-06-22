@@ -1,5 +1,6 @@
 # 0840 Chat 公式Wikiへようこそ！
-<img src="https://github.com/koromoko10/0840-Chat/blob/main/assets/logo/0840%20Chat%20logo-high%5Byoko%5D.png?raw=true" title="logo" width="300"><br>
+
+![0840 Chat logo-high](https://github.com/user-attachments/assets/19c7e306-429f-4360-9e81-cbf689d43df2)
 
 https://github.com/user-attachments/assets/32a39eea-d9e9-469c-b43c-bdc74031bde6 
 
