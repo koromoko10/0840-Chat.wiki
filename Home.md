@@ -10,9 +10,7 @@ https://github.com/user-attachments/assets/32a39eea-d9e9-469c-b43c-bdc74031bde6
 > * [お問い合わせ](https://github.com/koromoko10/0840-Chat/wiki/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B) - よくある質問やお問い合わせ先を確認できます
 ***
 
-### お問い合わせ
-0840 Chat に関するお問い合わせなどありましたら、このリポジトリの _**[Issues](https://github.com/koromoko10/0840-Chat/issues)**_ やこちらの _**[フォーム](https://koromoko10-homepage.jimdofree.com/%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B/)**_ にてご連絡ください。
-### 作成者について
+### このプロジェクトの開発者
 0840 Chat は主に **[koromoko10](https://lit.link/koromoko10)** が開発・運営しています。
 #### このプロジェクトの貢献者
 0840 Chat はkoromoko10だけではなく、様々な人が貢献してくださっています。
