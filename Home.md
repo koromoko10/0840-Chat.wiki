@@ -1,6 +1,6 @@
 # 0840 Chat 公式Wikiへようこそ！
 
-![0840 Chat logo-high](https://github.com/user-attachments/assets/19c7e306-429f-4360-9e81-cbf689d43df2)
+<img width="250" height="250" alt="0840 Chat logo" src="https://github.com/user-attachments/assets/53f3a83d-7baa-41ab-a224-5d7834aa859a">
 
 https://github.com/user-attachments/assets/32a39eea-d9e9-469c-b43c-bdc74031bde6 
 
